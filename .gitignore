@@ -1,0 +1,12 @@
+.gradle/
+build/
+local.properties
+/tools/
+/research/
+/artifacts/
+*.apk
+*.idsig
+*.jks
+*.keystore
+.env
+.env.*
